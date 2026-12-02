@@ -5,18 +5,18 @@
 
 You can take these to any print shop (such as Kinko's) and they will be well-equipped to print them for you:
 
-### [KNOW YOUR HTTP HEADERS!](https://github.com/jesusabdullah/know-your-http/blob/master/headers.pdf?raw=true)
+### [KNOW YOUR HTTP HEADERS!](headers.pdf?raw=true)
 
-[![](https://raw.github.com/bigcompany/know-your-http/master/thumbnails/headers.png)](https://github.com/jesusabdullah/know-your-http/blob/master/headers.pdf?raw=true)
+[![](thumbnails/headers.png)](headers.pdf?raw=true)
 
 
-### [KNOW YOUR HTTP METHODS!](https://github.com/jesusabdullah/know-your-http/blob/master/methods.pdf?raw=true)
+### [KNOW YOUR HTTP METHODS!](methods.pdf?raw=true)
 
-[![](https://raw.github.com/bigcompany/know-your-http/master/thumbnails/methods.png)](https://github.com/jesusabdullah/know-your-http/blob/master/methods.pdf?raw=true)
+[![](thumbnails/methods.png)](methods.pdf?raw=true)
 
-### [KNOW YOUR HTTP STATUS CODES!](https://github.com/jesusabdullah/know-your-http/blob/master/status-codes.pdf?raw=true)
+### [KNOW YOUR HTTP STATUS CODES!](status-codes.pdf?raw=true)
 
-[![](https://raw.github.com/bigcompany/know-your-http/master/thumbnails/status-codes.png)](https://github.com/jesusabdullah/know-your-http/blob/master/status-codes.pdf?raw=true)
+[![](thumbnails/status-codes.png)](status-codes.pdf?raw=true)
 
 # For Sale
 
